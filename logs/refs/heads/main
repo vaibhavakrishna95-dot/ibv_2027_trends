@@ -1,0 +1,29 @@
+0000000000000000000000000000000000000000 ff0cb43d6e1620ffea06952d87903c4ad12a5ec7 Your Name <you@example.com> 1797155477 +0000	commit (initial): chore: initialize repository with README
+ff0cb43d6e1620ffea06952d87903c4ad12a5ec7 d7b468ecfc38232497c88bb3b08efeaa3be46f39 Your Name <you@example.com> 1797155477 +0000	commit: chore: add .gitignore
+d7b468ecfc38232497c88bb3b08efeaa3be46f39 9907afbc0821a079dc9c067432152c2906509e0e Your Name <you@example.com> 1797155477 +0000	commit: docs: add MIT license
+9907afbc0821a079dc9c067432152c2906509e0e 94c2c82f311783229455994db50ec4d5240ad15a Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add sealed Insight type with Stat and Action records
+94c2c82f311783229455994db50ec4d5240ad15a 33146e6a9acc8529b39af03b41343e09fa7bd77d Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add Trend record
+33146e6a9acc8529b39af03b41343e09fa7bd77d 57b675e1f6dfc9c5100c96ed28785f05aebda02c Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add Trend 1 data
+57b675e1f6dfc9c5100c96ed28785f05aebda02c f08412e607ba293bc0d3a9d9a9d86c956fba34f2 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add JSON serialization for Insight and Trend (wip)
+f08412e607ba293bc0d3a9d9a9d86c956fba34f2 ef5583656401c5e527db459eb1b8c899b19b8e6a Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add list serialization to Json
+ef5583656401c5e527db459eb1b8c899b19b8e6a 35dcb21d6d4e3044697a57c05e47187854c8c339 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add HTTP server skeleton with virtual threads
+35dcb21d6d4e3044697a57c05e47187854c8c339 62defe7912785f52a1d9a6de59dee0376ca2efe4 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add GET /api/trends endpoint
+62defe7912785f52a1d9a6de59dee0376ca2efe4 7ebfb6cce9ffec5ba82ff90b26a8f5cdc4c446b1 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add GET /api/trends/{id} with 404 handling
+7ebfb6cce9ffec5ba82ff90b26a8f5cdc4c446b1 4bcd9729b5533f2b424c1f732bf447a26e18b237 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add culture readiness scoring
+4bcd9729b5533f2b424c1f732bf447a26e18b237 8d58af9fd47e4700099b4f3cfa2f1ac2d2d325e6 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add GET /api/readiness endpoint
+8d58af9fd47e4700099b4f3cfa2f1ac2d2d325e6 c330ce1f75a1e8d92a576e0791eeb0e7827e9b1d Your Name <you@example.com> 1797155477 +0000	commit: feat(java): serve static web files with path traversal protection
+c330ce1f75a1e8d92a576e0791eeb0e7827e9b1d a143fd3d1360c1bde63b20fd528e39c82b634924 Your Name <you@example.com> 1797155477 +0000	commit: feat(web): add HTML skeleton
+a143fd3d1360c1bde63b20fd528e39c82b634924 033b284b02d4544eb5d33678c49fbc5a4b7d40c5 Your Name <you@example.com> 1797155477 +0000	commit: style(web): add base styles
+033b284b02d4544eb5d33678c49fbc5a4b7d40c5 41025e83d348979b05c86d3b2a5a590231cadfde Your Name <you@example.com> 1797155477 +0000	commit: feat(web): render trend cards from API
+41025e83d348979b05c86d3b2a5a590231cadfde feeba248ebe9e733e797707201315db1bb573236 Your Name <you@example.com> 1797155477 +0000	commit: feat(web): make trend cards expandable
+feeba248ebe9e733e797707201315db1bb573236 a1fba8b6ed165ba81c2a9de49b20e29310f06c5b Your Name <you@example.com> 1797155477 +0000	commit: feat(web): add culture readiness quiz
+a1fba8b6ed165ba81c2a9de49b20e29310f06c5b b69c7fc26a4a283635a86dd7ec350d4fb0b4cd1b Your Name <you@example.com> 1797155477 +0000	commit: feat(python): add Team model with enterprise score and gap
+b69c7fc26a4a283635a86dd7ec350d4fb0b4cd1b 9649fff70dddd1b3b0eb496ff20f37023b122851 Your Name <you@example.com> 1797155477 +0000	commit: data: add sample teams.csv
+9649fff70dddd1b3b0eb496ff20f37023b122851 d167d2aaaf490728177fadec39f13196d6f3629c Your Name <you@example.com> 1797155477 +0000	commit: feat(python): add CSV loader
+d167d2aaaf490728177fadec39f13196d6f3629c 5f2b6ba19aba9b1082c0e2fc502f87d4f83d5281 Your Name <you@example.com> 1797155477 +0000	commit: feat(python): add CLI report
+5f2b6ba19aba9b1082c0e2fc502f87d4f83d5281 f75dc4b54831c8541129b43070071b591a2db3de Your Name <you@example.com> 1797155477 +0000	commit: test(python): add unit tests for Team
+f75dc4b54831c8541129b43070071b591a2db3de 686ec12ac653c3e9df099c398b9ba78c819702e4 Your Name <you@example.com> 1797155477 +0000	commit: test(java): add readiness scoring tests
+686ec12ac653c3e9df099c398b9ba78c819702e4 e85b3d2fbfa9d1ddebd71f3bc20c70b91978bbd0 Your Name <you@example.com> 1797155477 +0000	commit: feat(java): add summaries for trends 2-5
+e85b3d2fbfa9d1ddebd71f3bc20c70b91978bbd0 69b0ce3261b5c1143a9869101448d77808e032d8 Your Name <you@example.com> 1797155477 +0000	commit: ci: add GitHub Actions workflow for Java and Python
+69b0ce3261b5c1143a9869101448d77808e032d8 ed2ecfc36e3f3a9cc0dab5647240767c96b7ea51 Your Name <you@example.com> 1797155477 +0000	commit: chore: add Makefile with build, test, run, report
+ed2ecfc36e3f3a9cc0dab5647240767c96b7ea51 3bb412c264fa293f90726abb712222a106ddd6fe Your Name <you@example.com> 1797155477 +0000	commit: docs: expand README with usage and API
