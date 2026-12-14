@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #161616; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; cursor: pointer; }
+.card:hover { border-color: #0f62fe; }
+.bar { background: #e0e0e0; border-radius: 4px; height: 10px; }
+.bar > div { background: #0f62fe; height: 10px; border-radius: 4px; }
+.action { background: #edf5ff; padding: .5rem; border-radius: 4px; margin: .4rem 0; }
+label { display: block; margin: .5rem 0; }
