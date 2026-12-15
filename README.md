@@ -3,7 +3,7 @@
 #A small multi-language project based on the IBM IBV report *"5 trends for 2027: When momentum will compound"*.
 
 | Part | Tech | Purpose |
-|------|------|---------|i
+|------|------|---------|
 | `java/` | Java 21 (records, sealed types, pattern-matching switch, virtual threads) | Dependency-free REST backend |
 | `web/` | JavaScript, HTML, CSS | Trend explorer UI and culture readiness quiz |
 | `python/` | Python 3 | Offline team analysis (individual productivity vs enterprise readiness) |
