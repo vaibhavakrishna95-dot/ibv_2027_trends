@@ -1,4 +1,4 @@
-y# IBV 2027 Trends Explorer
+# IBV 2027 Trends Explorer
 
 A small multi-language project based on the IBM IBV report *"5 trends for 2027: When momentum will compound"*.
 
