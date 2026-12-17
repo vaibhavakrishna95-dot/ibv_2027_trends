@@ -4,7 +4,7 @@
 
 | Part | Tech | Purpose |
 |------|------|---------|
-| `java/` | Java 21 (records, sealed types, pattern-matching switch, virtual threads) | Dependency-free REST backend |
+| `java/` | Java 21 (records, sealed / types, pattern-matching switch, virtual threads) | Dependency-free REST backend |
 | `web/` | JavaScript, HTML, CSS | Trend explorer UI and culture readiness quiz |
 | `python/` | Python 3 | Offline team analysis (individual productivity vs enterprise readiness) |
 
